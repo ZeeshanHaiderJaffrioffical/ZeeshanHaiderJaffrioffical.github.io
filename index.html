@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeeshan Haider Jaffri | Noha, Qasida, Naat</title>
+<meta name="description" content="Zeeshan Haider Jaffri ke 19 albums, nohay, kalam, kitabein, video aur live programs.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@300;400;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<nav>
+  <a class="brand" href="#home">Zeeshan Haider Jaffri</a>
+  <div class="menu">
+    <a href="#audio">Audio</a><a href="#video">Video</a><a href="#kalam">Kalam</a><a href="#live">Live</a>
+    <a href="#bio">Biography</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header id="home">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <svg class="star" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width=".6">
+      <rect x="40" y="40" width="120" height="120"/><rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)"/>
+      <rect x="58" y="58" width="84" height="84"/><rect x="58" y="58" width="84" height="84" transform="rotate(45 100 100)"/>
+      <circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="40"/>
+    </g>
+  </svg>
+  <div class="hero">
+    <p class="urdu bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+    <h1><span>Zeeshan</span> <span>Haider</span> <span>Jaffri</span></h1>
+    <p class="urdu name">ذیشان حیدر جعفری</p>
+    <p class="tag">Noha · Qasida · Naat · Manqabat</p>
+    <div class="cta"><a class="btn gold" href="#audio">Nohay Sunein</a><a class="btn" href="#video">Video Dekhein</a></div>
+    <p class="hijri" id="hijri"></p>
+  </div>
+  <a class="scroll" href="#stats" aria-label="Neeche">⌄</a>
+</header>
+
+<section id="stats" class="stats reveal">
+  <div><b data-to="19">0</b><span>Albums</span></div>
+  <div><b id="statTracks" data-to="0">0</b><span>Nohay</span></div>
+  <div><b data-to="25">0</b><span>Likhe Kalam</span></div>
+  <div><b data-to="14">0</b><span>Kitabein</span></div>
+</section>
+
+<section class="quote reveal"><p id="quote"></p></section>
+
+<main>
+  <section id="audio" class="reveal">
+    <h2>Audio Nohay</h2>
+    <input id="search" type="search" placeholder="Noha talash karein…" aria-label="Talash">
+    <div id="albums" class="chips"></div>
+    <div id="tracks"></div>
+    <button id="moreTracks" class="btn">Mazeed dekhein</button>
+  </section>
+
+  <section id="video" class="reveal">
+    <h2>Video</h2>
+    <div id="filters" class="chips"></div>
+    <div id="grid" class="grid"></div>
+    <button id="more" class="btn">Mazeed dekhein</button>
+  </section>
+
+  <section id="kalam" class="reveal">
+    <h2>Likha Hua Kalam</h2>
+    <div id="kalamList" class="pdfs"></div>
+    <h2 class="sub">Kitabein</h2>
+    <div id="bookList" class="pdfs"></div>
+  </section>
+
+  <section id="live" class="reveal">
+    <h2>Live Programs</h2>
+    <div id="liveGrid" class="grid"></div>
+  </section>
+
+  <section id="bio" class="reveal">
+    <h2>Biography</h2>
+    <div class="bio">
+      <p><b>Zeeshan Haider</b> 1995 mein Dera Ghazi Khan mein paida hue. Un ka khandan taqreeban 150 saal se Imam Hussain (a.s) ki azadari aur nauha khwani se wabasta hai.</p>
+      <p>Unhon ne bachpan hi mein nohay parhna shuru kiye aur taqreeban bees saal se parh rahe hain, aksar apne chacha Qurban Jafari ke saath. Ab tak Urdu, Punjabi aur Seraiki mein sainkron kalam parh chuke hain.</p>
+      <p>Unhein shayari aur deeni kitabon ka shauq hai, aur tareeqi taleem bhi jari hai.</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="reveal">
+    <h2>Gallery</h2>
+    <div class="grid two">
+      <a class="card photo" href="https://zeeshanhaider.com.pk/gallery_01.html" target="_blank" rel="noopener">
+        <img src="https://zeeshanhaider.com.pk/gallery/ziaraat/ziaraat.jpg" alt="Ziaraat" loading="lazy" onerror="this.remove()"><span>Ziaraat</span></a>
+      <a class="card photo" href="https://zeeshanhaider.com.pk/gallery_02.html" target="_blank" rel="noopener">
+        <img src="https://zeeshanhaider.com.pk/gallery/misc/misc.jpg" alt="Miscellaneous" loading="lazy" onerror="this.remove()"><span>Miscellaneous</span></a>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Rabta aur Social Media</h2>
+    <div id="links" class="links"></div>
+    <p class="center"><a class="btn gold" href="https://zeeshanhaider.com.pk/contact.php" target="_blank" rel="noopener">Contact Form</a></p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Zeeshan Haider Jaffri</footer>
+
+<dialog id="player">
+  <button id="close" aria-label="Band karein">✕</button>
+  <div id="frame"></div>
+  <h3 id="ptitle"></h3>
+  <div id="pdl" class="actions"></div>
+  <div id="pkalam" class="urdu kalam"></div>
+</dialog>
+
+<div id="bar" hidden>
+  <div class="eq big"><i></i><i></i><i></i><i></i></div>
+  <div class="info"><b id="bt"></b><small id="bm"></small></div>
+  <div class="ctl">
+    <button id="prev" aria-label="Pichla">⏮</button>
+    <button id="pp" aria-label="Play ya pause">▶</button>
+    <button id="next" aria-label="Agla">⏭</button>
+  </div>
+  <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span id="time">0:00</span>
+  <a id="bdl" class="btn" href="#">Download</a>
+</div>
+
+<script src="data/content.js"></script>
+<script src="data/videos.js"></script>
+<script src="data/audio.js"></script>
+<script src="data/library.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
