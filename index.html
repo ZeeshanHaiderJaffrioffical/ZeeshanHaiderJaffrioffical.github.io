@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeeshan Haider Jaffri | Noha, Qasida, Naat</title>
+<meta name="description" content="Zeeshan Haider Jaffri ke nohay, qasiday, naat, written kalam aur live programs.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@300;400;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="#home">Zeeshan Haider Jaffri</a>
+  <div><a href="#kalam">Kalam</a><a href="#live">Live</a><a href="#social">Social</a></div>
+</nav>
+
+<header id="home">
+  <p class="urdu bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+  <h1>Zeeshan Haider Jaffri</h1>
+  <p class="urdu name">ذیشان حیدر جعفری</p>
+  <p class="tag">Noha · Qasida · Naat · Manqabat</p>
+  <a class="btn gold" href="#kalam">Kalam Sunein</a>
+</header>
+
+<main>
+  <section id="kalam">
+    <h2>Kalam</h2>
+    <input id="search" type="search" placeholder="Noha ya qasida talash karein…" aria-label="Talash">
+    <div id="filters"></div>
+    <div id="grid" class="grid"></div>
+    <button id="more" class="btn">Mazeed dekhein</button>
+  </section>
+
+  <section id="live">
+    <h2>Live Programs</h2>
+    <div id="liveGrid" class="grid"></div>
+  </section>
+
+  <section id="social">
+    <h2>Social Media</h2>
+    <div id="links" class="links"></div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Zeeshan Haider Jaffri</footer>
+
+<dialog id="player">
+  <button id="close" aria-label="Band karein">✕</button>
+  <div id="frame"></div>
+  <h3 id="ptitle"></h3>
+  <div id="pdl" class="actions"></div>
+  <div id="pkalam" class="urdu kalam"></div>
+</dialog>
+
+<script src="data/content.js"></script>
+<script src="data/videos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

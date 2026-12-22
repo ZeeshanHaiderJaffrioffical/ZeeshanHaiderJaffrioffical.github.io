@@ -1,16 +1,30 @@
-## Hi there 👋
+# Zeeshan Haider Jaffri - Website
 
-<!--
-**ZeeshanHaiderJaffrioffical/ZeeshanHaiderJaffrioffical** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 1. GitHub par live karna
+1. github.com par account banayein, phir **New repository** (Public).
+2. **Add file > Upload files** se is folder ke andar ki tamam cheezein upload karein.
+3. **Settings > Pages > Deploy from a branch > main / (root) > Save**.
+4. Kuch minute mein site `https://USERNAME.github.io/REPO/` par hogi.
 
-Here are some ideas to get you started:
+`.github` folder chhupa hua hota hai. Agar upload na ho to **Add file > Create new file** mein
+naam `.github/workflows/sync.yml` likh kar us file ka code paste karein.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 2. YouTube ki tamam videos lana
+1. console.cloud.google.com par project banayein, **YouTube Data API v3** enable karein, **API key** banayein.
+2. Repo mein **Settings > Secrets and variables > Actions > New repository secret**: naam `YT_API_KEY`.
+3. **Actions > YouTube sync > Run workflow**. Is ke baad yeh rozana khud chalega.
+4. Channel ID pehle se lagi hui hai. Agar videos ghalat hon ya "Channel nahi mila" aaye to
+   usi page ke **Variables** tab mein `YT_CHANNEL` banayein aur sahi channel ID ya @handle likhein.
+
+API key kabhi code mein na likhein.
+
+## 3. Kalam likhna
+`data/content.js` kholein aur example ki tarah har video ID ke neeche kalam paste karein.
+
+## 4. MP3 aur Video download
+1. Repo mein **Releases > Create a new release** (tag `audio` ya `video`).
+2. Artist ki apni original files attach karein (har file 2 GB se kam).
+3. File ka link copy kar ke `data/content.js` mein `mp3` / `mp4` par lagayein.
+
+Download button sirf un videos par nazar aata hai jin ka link diya gaya ho.
+Sirf woh files upload karein jin ki artist ne ijazat di ho.
